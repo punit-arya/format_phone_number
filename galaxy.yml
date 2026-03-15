@@ -1,0 +1,13 @@
+namespace: thearya
+name: format_phone_number
+version: "0.1.0"
+readme: README.md
+authors:
+  - Punit Arya (couldberightcouldbewrong@gmail.com)
+description: >
+  Ansible plug-in filter in a collection.
+license:
+  - Apache-2.0
+dependencies: {}
+repository: "https://github.com/punit-arya/format_phone_number"
+documentation: "https://github.com/punit-arya/format_phone_number/blob/main/README.md"
